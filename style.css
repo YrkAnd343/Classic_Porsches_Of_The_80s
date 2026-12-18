@@ -1,5 +1,5 @@
 body {
-    background-color: blanchedalmond;
+    background-color: slateblue;
     font-family: arial, sans-serif;
     margin: 40px;
 }
@@ -10,7 +10,7 @@ h1 {
 }
 
 h2 {
-    color: darkgray;
+    color: cadetblue;
     text-align: center;
 }
 
@@ -27,7 +27,7 @@ h3 {
 
 .porsche-kort {
     width: 30%;
-    background-color: antiquewhite;
+    background-color: slateblue;
     border: 2px gray solid;
     border-radius: 15px;
     padding: 15px;
@@ -45,7 +45,7 @@ h3 {
 .porsche-side {
     max-width: 800px;
     margin: 40px auto;
-    background-color: darkgray;
+    background-color: slateblue;
     padding: 30px;
     border-radius: 15px;
     text-align: center;
